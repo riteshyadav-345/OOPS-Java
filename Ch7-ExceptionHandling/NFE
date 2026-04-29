@@ -1,0 +1,13 @@
+class NFE{
+    public static void main(String[] args) {
+    String str = "ankit";
+    try{
+        int a = Integer.parseInt(str);
+        System.out.println(a);
+    }
+    catch(NumberFormatException e){
+        System.out.println("NumberFormatException caught");
+    }
+    System.out.println("Program ended"); 
+    }
+}
